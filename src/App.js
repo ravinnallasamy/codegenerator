@@ -92,7 +92,7 @@ const App = () => {
             <h1>CodeGenerator</h1>
           </div>
           <p className="tagline">
-            Transform natural language logic into IEC 61131-3 code
+            Transform natural language logic into IEC 61131 code
           </p>
         </header>
 
